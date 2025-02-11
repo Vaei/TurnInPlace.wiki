@@ -9,8 +9,8 @@ For this you must add my `SimpleAnimation` plugin to your project. https://githu
 Then you can enable `bDrawServerPhysicsBodies` on your `UTurnInPlace` component.
 
 > [!TIP]
-> You do not need to modify this plugin at all; it is added as an optional plugin and will detect it being added.
-> <br>You will need to reload your project in your IDE and recompile after adding it so that the `WITH_SIMPLE_ANIMATION` pre-processor updates
+> You do not need to modify this plugin at all. Tt is added as an optional plugin and will detect it being added.
+> <br>Enable the SimpleAnimation plugin in your .uproject then recompile your code so that the `WITH_SIMPLE_ANIMATION` pre-processor compiles the functionality
 
 # Logging
 
