@@ -1,5 +1,9 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/TurnInPlace/blob/main/Resources/Icon128.png">
 
+# Preview
+
+This is what you see with the debugging all enabled
+
 ![debugging_example](https://github.com/Vaei/repo_files/blob/main/TurnInPlace/debugging_example.png)
 
 # Server Physics Bodies
