@@ -7,11 +7,13 @@
 
 Navigate to the Plugin's Content folder and find the 'Demo' folder.
 
-This is everything you need to try out `Actor Turn In Place`! Assign `BP_Character_Turn` to your GameMode's `DefaultPawnClass`.
+This is everything you need to try out `Actor Turn In Place`! Open the `ThirdPersonMap`.
 
 When you Play In Editor (PIE) you will be playing as the demo character.
 
-On this Character is a property `MovementType` with 3 options. Hover over each option to see what it does! By default it uses `Orient to Movement` which enables `UCharacterMovementComponent::bOrientRotationToMovement`. You will find that the Movement Component on this Character has a new property called `RotateToLastInputVector` which is enabled by default.
+On this Character is a property `MovementType` with 3 options.
+
+Hover over each option to see what it does! By default it uses `Orient to Movement` which enables `UCharacterMovementComponent::bOrientRotationToMovement`. You will find that the Movement Component on this Character has a new property called `RotateToLastInputVector` which is enabled by default.
 
 Without any turn in place solution, this property would allow you to tap a directional key and it would continue rotating towards that direction even when you are no longer pressing any input.
 
@@ -20,6 +22,9 @@ With turn in place, it will turn in place towards that direction. This is how we
 Now try changing `MovementType` to the other options to experiment. `Strafe Desired` enables `UCharacterMovementComponent::bUseControllerDesiredRotation` to have a strafing type movement mode that smoothly interpolates instead of snapping. This is a great movement mode for melee combat while strafing!
 
 And finally, `Strafe Direct` enables `ACharacter::bUseControllerRotationYaw` to provide a snapping strafe, well suited to shooters.
+
+> [!TIP]
+> You can also walk over the buttons in the demo map to change movement type and get a description of how they function
 
 # Integration
 
