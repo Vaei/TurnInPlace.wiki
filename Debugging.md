@@ -10,7 +10,7 @@ Then you can enable `bDrawServerPhysicsBodies` on your `UTurnInPlace` component.
 
 > [!TIP]
 > You do not need to modify this plugin at all; it is added as an optional plugin and will detect it being added.
-> <br>You will need to reload your project in your IDE and recompile after adding it.
+> <br>You will need to reload your project in your IDE and recompile after adding it so that the `WITH_SIMPLE_ANIMATION` pre-processor updates
 
 # Logging
 
