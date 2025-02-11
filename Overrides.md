@@ -22,7 +22,7 @@ Then override `GetTurnModeTag` to return the current Turn Mode you want to apply
 
 Turn In Place has 3 modes.
 
-* Enabled -- working as normal.
+* Enabled -- Working as normal.
 * Locked -- Will not rotate, maintains facing direction
 * Paused -- Acts as if there is no turn in place, very useful for montages
 
