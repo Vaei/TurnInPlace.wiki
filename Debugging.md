@@ -6,7 +6,7 @@ This is extremely useful, it visualizes the physics bodies on the server, so you
 
 For this you must add my `SimpleAnimation` plugin to your project. https://github.com/Vaei/SimpleAnimation
 
-Then you can enable `bDrawServerPhysicsBodies` on your `UTurnInPlace` component. You do not need to modify this plugin at all; it is added as an optional plugin and will detect it being added. You will likely need to recompile after adding it.
+Then you can enable `bDrawServerPhysicsBodies` on your `UTurnInPlace` component. You do not need to modify this plugin at all; it is added as an optional plugin and will detect it being added. You will likely need to reload your project in your IDE and recompile after adding it.
 
 # Logging
 
