@@ -29,8 +29,6 @@ Integrating into your own project can be simple, but not always.
 
 There is a `ATurnInPlaceCharacter` provided for you that you can reparent your existing character onto. Or you can create a new character derived from this type. Or you can duplicate the included demo character and modify to your liking, but this guide assumes you haven't done this, otherwise you're already setup.
 
-The main thing you need to do is add a `TurnInPlace` component to your Character. Prior to doing this, you should probably create a new `TurnInPlace` component so that you can override the functions to modify the behaviour! Not everyone will need to do that, however.
-
 The only other thing you will need is an Animation Blueprint. This doesn't require any C++ and can be completed fully in Blueprint. Make sure to inherit from the `ITurnInPlaceAnimInterface` and to implement the functions it includes!
 
 Open up the included `ABP_Manny_Turn` anim blueprint. Simply copy/paste the idle state machine to the appropriate place in your anim graph.
