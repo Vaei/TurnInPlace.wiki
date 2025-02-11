@@ -1,5 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/TurnInPlace/blob/main/Resources/Icon128.png">
 
+![debugging_example](https://github.com/Vaei/repo_files/blob/main/TurnInPlace/debugging_example.png)
+
 # Server Physics Bodies
 
 This is extremely useful, it visualizes the physics bodies on the server, so you can actively observe the server's animations.
