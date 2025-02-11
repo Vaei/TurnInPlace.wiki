@@ -2,7 +2,7 @@
 
 # Server Physics Bodies
 
-This is extremely useful, it visualizes the physics bodies on the server, so you can see what the server is doing animation-wise.
+This is extremely useful, it visualizes the physics bodies on the server, so you can actively observe the server's animations.
 
 For this you must add my `SimpleAnimation` plugin to your project. https://github.com/Vaei/SimpleAnimation
 
