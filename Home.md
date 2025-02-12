@@ -46,7 +46,44 @@ When we play a networked root motion montage, a call is made to the `UTurnInPlac
 
 The Anim Set has a lot of parameters that change this behaviour without requiring an override, so start there.
 
+![ignore_montages](https://github.com/Vaei/repo_files/blob/main/TurnInPlace/ignore_montages.png)
 
+## Robust Implementation
 
+You can return an anim set based on the current animation state using the included interface
+
+![get_anim_set](https://github.com/Vaei/repo_files/blob/main/TurnInPlace/get_anim_set.png)
+
+Each AnimSet can define it's own Step Sizes, and each Turn Mode can define it's own Min and Max Turn Angle. So you're not bound by the same step sizes, etc., between stances or anim states.
+
+There are settings to customize the selection behaviour that determines which animation to select based on the Turn Angle.
+
+![animset_params](https://github.com/Vaei/repo_files/blob/main/TurnInPlace/animset_params.png)
+
+And you can override functions on the `UTurnInPlace` component to modify the turn in place result during runtime.
+
+![override_funcs](https://github.com/Vaei/repo_files/blob/main/TurnInPlace/override_funcs.png)
+
+## Multiplayer Ready
+
+Simulations are highly accurate and did not require additional replication to achieve between the server and local client.
+
+The `TurnOffset` is compressed to a uint16 and sent to simulated proxies who decompress and apply it. Even with high latency the simulated proxies turn in place smoothly, without jitter, and accurately.
+
+The only potential to come out of sync is a result of UE5 itself compressing the rotation, so you could just barely trigger a turn on the server and then not complete it on the local client, however this is difficult to achieve even when trying to do so intentionally, and will never be more than that single step out of sync, and will re-sync automatically when the character moves.
+
+Otherwise, the system is flawless.
 
 ## Exponential NetworkSmoothingMode
+
+Using Epic's Mesh-Based Turn In Place (Lyra, Fortnite) requires that you use the archaic Linear NetworkSmoothingMode. You don't need to do that, you can use Exponential with this system, and you should! It looks great.
+
+Lets not degrade the result of our entire project for something as unimportant as Turn In Place :(
+
+## Thread Safe
+
+The included demo setup for this plugin updates in Worker Threads to allow for async updates following best practices for ideal performance. For a demo it is not imperative, but it is intended that you copy the setup into your own anim graph.
+
+## Powerful Debugging Tools
+
+[Read here for more information on these!](https://github.com/Vaei/TurnInPlace/wiki/Debugging)
