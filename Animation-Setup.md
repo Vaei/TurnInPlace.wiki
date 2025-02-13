@@ -2,7 +2,7 @@
 
 Open Content Browser ➜ Select all Turn In Place Animations ➜ Right Click ➜ Animation Modifier(s) ➜ Add Modifiers ➜ TurnInPlaceModifier ➜ Apply
 
-You should see curves on the animations that represent the turn itself ( `RemainingTurnYaw` ) and the weight ( `TurnYawWeight` )
+You should now see curves on the animations that represent the turn itself ( `RemainingTurnYaw` ) and the weight ( `TurnYawWeight` )
 
 Check `Force Root Lock` on the Animations.
 
