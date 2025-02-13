@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/TurnInPlace/blob/main/Resources/Icon128.png">
 
 > [!NOTE]
-> Animations must contain root motion
+> Animations must contain root motion to extract curve data from
 
 Open Content Browser ➜ Select all Turn In Place Animations ➜ Right Click ➜ Animation Modifier(s) ➜ Add Modifiers ➜ TurnInPlaceModifier ➜ Apply
 
