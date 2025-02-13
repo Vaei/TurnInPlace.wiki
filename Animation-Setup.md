@@ -9,4 +9,6 @@ You should now see curves on the animations that represent the turn itself ( `Re
 
 Enable `Force Root Lock` on the Animations.
 
+Assign `Uniform Indexable` curve compression and compress the animations.
+
 That's it! Don't forget to assign them to your AnimSet.
