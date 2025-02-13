@@ -1,9 +1,12 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/TurnInPlace/blob/main/Resources/Icon128.png">
 
+> [!NOTE]
+> Animations must contain root motion
+
 Open Content Browser ➜ Select all Turn In Place Animations ➜ Right Click ➜ Animation Modifier(s) ➜ Add Modifiers ➜ TurnInPlaceModifier ➜ Apply
 
 You should now see curves on the animations that represent the turn itself ( `RemainingTurnYaw` ) and the weight ( `TurnYawWeight` )
 
-Check `Force Root Lock` on the Animations.
+Enable `Force Root Lock` on the Animations.
 
 That's it! Don't forget to assign them to your AnimSet.
