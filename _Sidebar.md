@@ -11,3 +11,4 @@
 * [Overrides](https://github.com/Vaei/TurnInPlace/wiki/Overrides)
 * [Multiplayer](https://github.com/Vaei/TurnInPlace/wiki/Multiplayer)
 * [Debugging](https://github.com/Vaei/TurnInPlace/wiki/Debugging)
+* [APawn Support](https://github.com/Vaei/TurnInPlace/wiki/APawn-Support)
