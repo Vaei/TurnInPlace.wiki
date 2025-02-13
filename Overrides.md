@@ -6,6 +6,10 @@ There are several overrides that can change the way Turn In Place behaves during
 > Make sure you have a derived `UTurnInPlace` component and that the `Component Class` on your character has been changed to the derived type.
 > <br>You can do this in either Blueprint or C++
 
+# Cache Updated Character
+
+Override this if you want to cast to your own character and cache it for later use
+
 # Get Mesh
 
 Override this if the mesh you turn isn't the mesh returned by `ACharacter::GetMesh()`.
@@ -36,3 +40,20 @@ Override this to change the behaviour based on run-time conditions.
 Root Motion Montages will pause the turn in place if it fails this check.
 
 If you want to add exceptions to the existing system then you can override this. You probably won't need to.
+
+# Advanced Overrides
+
+> [!TIP]
+> You do not need to override anything here unless you're [using `APawn` instead of `ACharacter`](https://github.com/Vaei/TurnInPlace/wiki/APawn-Support)
+
+## Is Playing Networked Root Motion Montage
+
+Calls the equivalent function from `ACharacter`
+
+## Get Controller
+
+Retrieves an `AController` that is only used for drawing debug arrows
+
+## Get Debug Draw Arrow Location
+
+Gets the location at the base of the actor's capsule (their feet) to draw the arrows from, also has an out bool& parameter to determine if the location is valid or not.
