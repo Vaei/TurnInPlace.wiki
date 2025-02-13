@@ -27,7 +27,7 @@
 
 ## Recommended Overrides
 
-`GetTurnModeTag()` Otherwise it will return `FTurnInPlaceTags::TurnMode_Movement` ( `TurnMode.Movement` )
+`GetTurnModeTag()` otherwise it will return `FTurnInPlaceTags::TurnMode_Movement` ( `TurnMode.Movement` )
 
 `IsPlayingNetworkedRootMotionMontage()` if you want root motion montage handling
 
