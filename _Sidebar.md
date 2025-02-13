@@ -5,6 +5,7 @@
 ## Turn In Place
 * [Overview](https://github.com/Vaei/TurnInPlace/wiki/)
 * [How to Use](https://github.com/Vaei/TurnInPlace/wiki/How-to-Use)
+* [Animation Setup](https://github.com/Vaei/TurnInPlace/wiki/Animation-Setup)
 * [Frequently Asked Questions](https://github.com/Vaei/TurnInPlace/wiki/Frequently-Asked-Questions)
 
 ## Resources
