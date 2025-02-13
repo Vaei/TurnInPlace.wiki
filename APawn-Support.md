@@ -33,6 +33,10 @@
 
 `GetMesh()` otherwise it will be the first returned by `GetOwner()->FindComponentByClass<USkeletalMeshComponent>()`
 
+`GetController()` otherwise debugging functions won't work -- not actually required to have a controller
+
+`GetDebugDrawArrowLocation()` otherwise debugging functions won't work -- this is generally where your actor's feet are, where debug arrows are drawn from
+
 `FaceRotation()` ( **C++ only** ) to update rotation based on your own pawn instead of `ACharacter::FaceRotation()` method
 
 `PhysicsRotation()` ( **C++ only** ) to update rotation based on your own movement component instead of `UCharacterMovementComponent::PhysicsRotation()` method
