@@ -6,4 +6,4 @@ You should see curves on the animations that represent the turn itself ( `Remain
 
 Check `Force Root Lock` on the Animations.
 
-That's it! You should
+That's it! Don't forget to assign them to your AnimSet.
