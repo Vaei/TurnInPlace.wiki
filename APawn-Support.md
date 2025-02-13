@@ -12,7 +12,6 @@
 > [!IMPORTANT]
 > **This guide has information on how to support `APawn` rather than `ACharacter` + `UCharacterMovementComponent`**
 > <br>
-> <br>You should fork this repo and modify to your own needs
 > <br>The implementation will depend on your `APawn` and you will need to figure out where to make the equivalent calls for `ACharacter::FaceRotation()` and/or `UCharacterMovementComponent::PhysicsRotation()` yourself
 > <br>The `UTurnInPlace::TurnInPlace()` function is generic and should support any `APawn`, the `FaceRotation()` and `PhysicsRotation()` functions are much less important when your Pawn is standing still as they typically reroute into `TurnInPlace()` then exit out
 
