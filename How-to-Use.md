@@ -8,11 +8,22 @@
 > [!WARNING]
 > Do not download as a zip, or you will not receive content
 
-## Git Clone
+> [!CAUTION]
+> Your project will need to be compiled, so it needs to be a code project
 
-For the most up to date version of the plugin, use `git clone` and clone it to your project's `Plugins` folder.
+Create a Plugins folder in your project directory if it does not already exist.
 
-Make sure to open your project with your IDE and compile. This plugin does not clone with pre-compiled binaries.
+Use `git clone https://github.com/Vaei/TurnInPlace.git` and clone it into this `Plugins` folder.
+
+Right click your .uproject (not the .uplugin) and `Generate Visual Studio project files`.
+
+If you attempt to open your project it will ask "The following modules are missing or built with a different engine version: ActorTurnInPlace ActorTurnInPlaceEditor".
+
+Click "Yes".
+
+If you get the error "ProjectName could not be compiled. Try rebuilding from source manually.", then open your project in your IDE. This typically means double-clicking the .sln if using Visual Studio. Now compile the project from your IDE. If you get a compiler error then you can find out the reason why it could not compile.
+
+Feel free to @vaei on Unreal Source Discord for help.
 
 # Demo Content
 
