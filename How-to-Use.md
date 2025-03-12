@@ -1,5 +1,29 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/TurnInPlace/blob/main/Resources/Icon128.png">
 
+# Installation
+
+> [!IMPORTANT]
+> The plugin needs to be added to your project or the engine
+
+> [!WARNING]
+> Do not download as a zip, or you will not receive content
+
+## Git Clone
+
+For the most up to date version of the plugin, use `git clone` and clone it to your project's `Plugins` folder.
+
+Make sure to open your project with your IDE and compile. This plugin does not clone with pre-compiled binaries.
+
+## Pre-Compiled
+
+Otherwise, you can download the pre-compiled binaries. This is not recommended because you will not be able to update via git but it is an option for new users who want a marketplace/fab-like experience.
+
+Only the most recent version of TurnInPlace is available pre-compiled and only for the previous 2 engine versions. Pre-compiled binaries may have delayed releases and are not always available for the latest versions immediately.
+
+[Pre-compiled binaries for UE5.5](https://github.com/Vaei/TurnInPlace/raw/refs/heads/package/ActorTurnInPlace_550.zip?download=)
+
+[Pre-compiled binaries for UE5.4](https://github.com/Vaei/TurnInPlace/raw/refs/heads/package/ActorTurnInPlace_540.zip?download=)
+
 # Demo Content
 
 > [!WARNING]
