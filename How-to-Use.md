@@ -23,7 +23,7 @@ Click "Yes".
 
 If you get the error "ProjectName could not be compiled. Try rebuilding from source manually.", then open your project in your IDE. This typically means double-clicking the .sln if using Visual Studio. Now compile the project from your IDE. If you get a compiler error then you can find out the reason why it could not compile.
 
-Feel free to @vaei on Unreal Source Discord for help.
+Feel free to `@vaei` on [Unreal Source Discord](https://discord.com/invite/unrealsource) in the `#ue5-general` channel for help.
 
 # Demo Content
 
