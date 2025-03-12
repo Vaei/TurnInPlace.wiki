@@ -17,7 +17,7 @@ Use `git clone https://github.com/Vaei/TurnInPlace.git` and clone it into this `
 
 Right click your .uproject (not the .uplugin) and `Generate Visual Studio project files`.
 
-If you attempt to open your project it will ask "The following modules are missing or built with a different engine version: ActorTurnInPlace ActorTurnInPlaceEditor".
+If you attempt to open your project it will ask "The following modules are missing or built with a different engine version".
 
 Click "Yes".
 
