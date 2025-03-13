@@ -15,11 +15,12 @@
 
 Download the version that corresponds to the engine version you are using.
 
-[Download for 5.5](https://drive.google.com/file/d/1FyjdwAvdZqF5lKoKRZCKk3-qnBosLw0J/view?usp=drive_link)
-
+[Download for 5.5](https://drive.google.com/file/d/1FyjdwAvdZqF5lKoKRZCKk3-qnBosLw0J/view?usp=drive_link) or 
 [Download for 5.4](https://drive.google.com/file/d/1Lje4nL6aeberSk_LUdpCDsPRRTTeY1jb/view?usp=drive_link)
 
+Create a Plugins folder in your project directory, or you can create it in your Engine's `Plugins\Marketplace` folder. Extract the plugin from the zip file into this folder.
 
+When you load your project, open the Plugins browser, and enable `ActorTurnInPlace` then restart the editor.
 
 ## Git Clone
 
