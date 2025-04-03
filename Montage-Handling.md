@@ -15,6 +15,8 @@ You can find relevant settings for controlling this behaviour in your AnimSet Pa
 
 There are two metadata curves you can add to specific animations or montages to modify their behaviour. By default they are named `PauseTurnInPlace` and `LockTurnInPlace`.
 
+![image](https://github.com/user-attachments/assets/9d0eaadf-e862-4706-a144-0e9a0b626199)
+
 You can also specify specific montages in your Params to modify their behaviour:
 
 ![image](https://github.com/user-attachments/assets/90b54281-13fc-4038-9ae3-fbf829c292f2)
