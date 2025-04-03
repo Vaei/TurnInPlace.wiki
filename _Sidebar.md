@@ -6,6 +6,7 @@
 * [Overview](https://github.com/Vaei/TurnInPlace/wiki/)
 * [How to Use](https://github.com/Vaei/TurnInPlace/wiki/How-to-Use)
 * [Animation Setup](https://github.com/Vaei/TurnInPlace/wiki/Animation-Setup)
+* [Montage Handling](https://github.com/Vaei/TurnInPlace/wiki/Montage-Handling)
 * [Frequently Asked Questions](https://github.com/Vaei/TurnInPlace/wiki/Frequently-Asked-Questions)
 
 ## Resources
