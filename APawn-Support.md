@@ -7,7 +7,8 @@
 > ***<br>Read every word, don't skim this guide, be warned you will lose a lot of time if you miss anything***
 
 > [!NOTE]
-> When Mover 2.0 is stable, usable for Player Characters, and actually a good upgrade/alternative to CMC, official support will be added
+> When Mover 2.0 is stable, usable for Player Characters, and actually a good upgrade/alternative to CMC
+> <br>Then official support will be added -- however that doesn't seem to be in the near future
 
 > [!IMPORTANT]
 > **This guide has information on how to support `APawn` rather than `ACharacter` + `UCharacterMovementComponent`**
