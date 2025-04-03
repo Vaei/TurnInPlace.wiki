@@ -35,6 +35,9 @@ Override this to change the behaviour based on run-time conditions.
 > [!TIP]
 > Montages are already handled by the parent function and will pause so long as it meets the requirements set out in your Anim Set Params.
 
+> [!IMPORTANT]
+> You can add metadata curves to animations and montages to override the behaviour, by default these curves are named `PauseTurnInPlace` and `LockTurnInPlace`
+
 # Should Ignore Root Motion Montage
 
 Root Motion Montages will pause the turn in place if it fails this check.
