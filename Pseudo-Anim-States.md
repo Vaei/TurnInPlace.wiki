@@ -12,4 +12,4 @@ The primary use-case for this is setting your mesh's `VisibilityBasedAnimTickOpt
 > [!TIP]
 > Refreshing bones is expensive and dedicated servers typically can't afford the cost
 
-To enable this system, simply set `UTurnInPlace::DedicatedServerAnimUpdateMode` to `ETurnAnimUpdateMode::Pseudo` instead of `ETurnAnimUpdateMode::Animation`
+To enable this system, simply set `UTurnInPlace::DedicatedServerAnimUpdateMode` to `ETurnAnimUpdateMode::Pseudo`
