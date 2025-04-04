@@ -16,5 +16,5 @@
 * [Debugging](https://github.com/Vaei/TurnInPlace/wiki/Debugging)
 
 ## Advanced
-* [Performance Optimization](https://github.com/Vaei/TurnInPlace/wiki/Performance-Optimization)
 * [APawn Support](https://github.com/Vaei/TurnInPlace/wiki/APawn-Support)
+* [Performance Optimization](https://github.com/Vaei/TurnInPlace/wiki/Performance-Optimization)
