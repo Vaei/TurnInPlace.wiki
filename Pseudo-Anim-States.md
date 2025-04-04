@@ -6,7 +6,7 @@
 _Available from version 1.3.0 onwards_
 
 > [!NOTE]
-> To enable this system, simply set `UTurnInPlace::DedicatedServerAnimUpdateMode` to `ETurnAnimUpdateMode::Pseudo`
+> To enable Pseudo Anim States, simply set `UTurnInPlace::DedicatedServerAnimUpdateMode` to `ETurnAnimUpdateMode::Pseudo`
 
 Pseudo anim state will run the same logic that the Animation Graph uses to produce the same result, but in code. It then queries the same animation asset for it's curve at the time, without actually playing the animation.
 
