@@ -25,3 +25,5 @@ Typically the current `FTurnInPlaceAnimSet` changes when we change stance or whe
 > You can respond to anim layer changing by overriding `UAnimInstance::LinkAnimClassLayers()` and `UAnimInstance::UnlinkAnimClassLayers()`
 
 `OverrideTurnInPlace()` is a `BlueprintNativeEvent`, modifying the forked plugin to be a virtual function and handling this entirely in C++ may gain something worthwhile (may not also).
+
+These changes brought the cost of `UTurnInPlace::FaceRotation` from 32μs to 13μs
