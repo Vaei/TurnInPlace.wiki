@@ -14,4 +14,7 @@
 * [Multiplayer](https://github.com/Vaei/TurnInPlace/wiki/Multiplayer)
 * [Pseudo Anim States](https://github.com/Vaei/TurnInPlace/wiki/Pseudo-Anim-States)
 * [Debugging](https://github.com/Vaei/TurnInPlace/wiki/Debugging)
+
+## Advanced
+* [Performance Optimization](https://github.com/Vaei/TurnInPlace/wiki/Performance-Optimization)
 * [APawn Support](https://github.com/Vaei/TurnInPlace/wiki/APawn-Support)
