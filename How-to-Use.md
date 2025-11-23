@@ -28,15 +28,14 @@ When you load your project, open the Plugins browser, and enable `ActorTurnInPla
 > This is the recommended method
 > <br>The plugin needs to be added to your project, and not the engine
 
-> [!WARNING]
-> Do not download as a zip, or you will not receive content
-
 > [!CAUTION]
 > Your project will need to be compiled, so it needs to be a code project
 
 Create a Plugins folder in your project directory if it does not already exist.
 
 Use `git clone https://github.com/Vaei/TurnInPlace.git` and clone it into this `Plugins` folder.
+
+Download Content from [Releases](https://github.com/Vaei/TurnInPlace/releases/tag/release) and unzip to the plugin's Content directory.
 
 Right click your .uproject (not the .uplugin) and `Generate Visual Studio project files`.
 
@@ -50,8 +49,8 @@ Feel free to `@vaei` on [Unreal Source Discord](https://discord.com/invite/unrea
 
 # Demo Content
 
-> [!WARNING]
-> Use `git clone` instead of downloading as a zip, or you will not receive content
+> [!NOTE]
+> Download Content from [Releases](https://github.com/Vaei/TurnInPlace/releases/tag/release) and unzip to the plugin's Content directory.
 
 Navigate to the Plugin's Content folder and find the 'Demo' folder.
 
